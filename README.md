@@ -54,5 +54,5 @@ Complete online store with cart system, payment gateway integration, and order m
 ## 🌐 Connect With Me
 
 Portfolio: https://connectnisa.com  
-LinkedIn: (add real link)  
-YouTube: (add link)
+LinkedIn: [https://l](https://www.linkedin.com/in/noor-un-nisa790/)
+YouTube: [(add link)](https://www.youtube.com/@connectnisa)
